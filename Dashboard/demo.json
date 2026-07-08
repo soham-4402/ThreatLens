@@ -1,0 +1,12 @@
+{
+  "records": [
+    {
+      "event_id": "205e81c2-689c-420c-a78c-c298cc7f9ffe",
+      "timestamp": "2026-07-07T12:31:32Z",
+      "source_ip": "222.103.232.16",
+      "user_id": "user_6",
+      "event_type": "login_success"
+    },
+  ],
+  "generated_at": "2026-07-07T12:31:32Z"
+}

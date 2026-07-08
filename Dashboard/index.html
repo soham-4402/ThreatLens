@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThreatLens</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>ThreatLens</h1>
+    <div class="header-status">
+      <span id="connection-status" class="status-dot status-unknown"></span>
+      <span id="last-updated">Not yet loaded</span>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="summary-cards" id="summary-cards">
+      <div class="card" data-severity="CRITICAL">
+        <div class="card-count" id="count-critical">0</div>
+        <div class="card-label">Critical</div>
+      </div>
+      <div class="card" data-severity="HIGH">
+        <div class="card-count" id="count-high">0</div>
+        <div class="card-label">High</div>
+      </div>
+      <div class="card" data-severity="MEDIUM">
+        <div class="card-count" id="count-medium">0</div>
+        <div class="card-label">Medium</div>
+      </div>
+      <div class="card" data-severity="LOW">
+        <div class="card-count" id="count-low">0</div>
+        <div class="card-label">Low</div>
+      </div>
+    </section>
+
+    <section class="filter-bar">
+      <label for="severity-filter">Filter by severity:</label>
+      <select id="severity-filter">
+        <option value="">All</option>
+        <option value="CRITICAL">Critical</option>
+        <option value="HIGH">High</option>
+        <option value="MEDIUM">Medium</option>
+        <option value="LOW">Low</option>
+      </select>
+      <button id="refresh-btn">Refresh now</button>
+    </section>
+
+    <section class="alerts-table-wrapper">
+      <table class="alerts-table">
+        <thead>
+          <tr>
+            <th>Severity</th>
+            <th>Type</th>
+            <th>Source IP</th>
+            <th>Details</th>
+            <th>Timestamp</th>
+          </tr>
+        </thead>
+        <tbody id="alerts-body">
+          <tr><td colspan="5" class="empty-state">Loading alerts…</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
